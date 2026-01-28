@@ -1,0 +1,365 @@
+/* ===============================
+   SERVICES PAGE
+=============================== */
+.services-page {
+  font-family: Arial, sans-serif;
+  color: #2b2b2b;
+}
+
+/* ===============================
+   CONTAINER — constrains content inside full-width strips
+=============================== */
+.section-strip .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ===============================
+   SECTION STRIP — background alternates full width
+=============================== */
+.section-strip {
+  width: 100%;
+  background: #d2b48c; /* tan */
+  padding: 60px 0;
+}
+
+.section-strip.light {
+  background: #f6efe9;
+}
+
+/* ===============================
+   HERO
+=============================== */
+.services-hero {
+  position: relative;
+  width: 100vw;
+  height: 80vh;
+  margin-left: calc(-50vw + 50%);
+  background: url("/images/our-services.jpeg") center center no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.services-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(60, 40, 30, 0.65);
+  z-index: 1;
+}
+
+.services-hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #f5f1ec;
+}
+
+.services-hero-content h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  color:#f5e6d3;
+}
+
+.services-hero-content p {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1.2rem;
+  color:#f5e6d3;
+}
+
+/* ===============================
+   EXAM SERVICES / TILES
+=============================== */
+.exam-services {
+  text-align: center;
+  margin: 0 auto;
+}
+
+.exam-services h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #5c4033;
+}
+
+/* Tiles Grid */
+.exam-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+  margin: 0 auto;
+  
+}
+
+/* Individual Tile */
+.exam-tiles .tile {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #d2b48c;
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 600;
+  color: #5c4033;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.exam-tiles .tile p {
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: #5c4033cc;
+  margin: 0;
+}
+
+.exam-tiles .tile:hover {
+  background-color: #f5e6d3;
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* White tiles only for the .white class */
+.exam-tiles.white .tile {
+  background-color: #f6efe9;   /* make the cards white */
+  color: #5c4033;             /* keep text dark so it’s readable */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.exam-tiles.white .tile p {
+  color: #5c4033cc;            /* optional: slightly transparent text */
+}
+
+/* Optional hover effect for white tiles */
+.exam-tiles.white .tile:hover {
+  background-color: #f5f5f5;
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+
+/* ===============================
+   ADMISSION CARDS
+=============================== */
+.exam-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.exam-card {
+  background-color: #d2b48c;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.exam-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+}
+
+.exam-card h3 {
+  font-size: 1.3rem;
+  color: #5c4033;
+  margin-bottom: 10px;
+}
+
+.exam-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #4a3527;
+}
+
+/* ===============================
+   RESPONSIVE
+=============================== */
+@media (max-width: 1024px) {
+  .exam-tiles {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  }
+
+  .exam-cards {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .services-hero-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .exam-tiles {
+    grid-template-columns: 1fr;
+  }
+
+  .exam-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ===============================
+   IMAGE TESTIMONIALS
+=============================== */
+.image-testimonials {
+  background-color: #d2b48c;
+  padding: 6rem 2rem;
+  text-align: center;
+}
+
+.image-testimonials h2 {
+  font-size: 2.4rem;
+  margin-bottom: 40px;
+  color: #5c4033;
+}
+
+.student-slide img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+  margin-bottom: 16px;
+}
+
+.student-slide {
+  padding: 10px;
+  text-align: center;
+}
+
+.student-slide img {
+  width: 100%;
+  height: 200px;      /* consistent height */
+  object-fit: cover;  /* fill container without distortion */
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+  margin-bottom: 12px;
+}
+
+@media (max-width: 600px) {
+  .student-slide img {
+    height: 180px;    /* slightly smaller on mobile */
+  }
+
+  .image-testimonials {
+    padding: 4rem 1rem; /* less padding on mobile */
+  }
+}
+
+
+/* ===============================
+   FAQ
+=============================== */
+
+.faq {
+  padding: 40px 20px;
+  background-color: #f6efe9;
+}
+
+.faq h2 {
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: #5c4033;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+
+.faq-category {
+  max-width: 800px;
+  margin: 0 auto 24px;
+  background-color: #e6caa3;   /* darkest tan */
+}
+
+/* Category header */
+.faq-category-title {
+  width: 100%;
+  background: transparent;
+  padding: 18px 22px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #5c4033;
+  border: none;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+    
+}
+
+/* Inner panel */
+.faq-category-questions {
+  background: #e0c097;        /* mid tan */
+  padding: 16px;
+}
+
+/* One question block */
+.faq-item {
+  margin-bottom: 12px;
+}
+
+/* Question button */
+.faq-question {
+  width: 100%;
+  background-color: #fdf9f5; /* cream */
+  border: none;
+  padding: 18px 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #5c4033;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* Answer panel */
+.faq-answer {
+  background-color: #fdf9f5; /* same cream as question */
+  padding: 1px 22px 18px;
+  color: #4a3527;
+}
+
+
+
+/* ===============================
+   RESPONSIVE
+=============================== */
+@media (max-width: 768px) {
+  .services-hero {
+    height: 50vh;
+    background-position: top center;
+    background-size: cover;
+    overflow: hidden;
+  }
+
+  .services-hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .services-hero-content p {
+    font-size: 1rem;
+  }
+
+  .exam-tiles {
+    grid-template-columns: 1fr; /* stack tiles vertically on mobile */
+    gap: 1rem;
+  }
+
+  .exam-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}

@@ -1,0 +1,32 @@
+.site-footer {
+  background: #3e2b21; /* darker than CTA */
+  color: #f5f1ec;
+  text-align: center;
+  padding: 10px 20px;
+  font-size: 0.95rem;
+  /* border-top: 3px solid #e6a23c;  */
+  margin-top: 6px;
+}
+
+.site-footer p {
+  margin: 8px 0;
+    color: #f5f1ec;
+}
+
+/* Social icons */
+.footer-social {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.footer-social a {
+  color: #f5f1ec;
+  font-size: 1.2rem;
+  transition: color 0.3s;
+}
+
+.footer-social a:hover {
+  color: #e6a23c; /* golden accent on hover */
+}

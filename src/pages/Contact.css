@@ -1,0 +1,211 @@
+.contact-page {
+  font-family: Arial, sans-serif;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  color: #2b2b2b; /* match about-page text color */
+}
+
+/* Hero */
+.contact-hero {
+   position: relative;
+  width: 100vw;
+  height: 80vh;
+  margin-left: calc(-50vw + 50%);
+  background: url("/images/contact-pages.png") center center no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.contact-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(60, 40, 30, 0.65); /* match about-hero-overlay */
+  z-index: 1;
+}
+
+.contact-hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #f5f1ec; /* match about-hero-content paragraph color */
+}
+
+.contact-hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  color: #f5e6d3;
+}
+
+.contact-hero-content p {
+  font-size: 1.2rem;
+    color: #f5e6d3;
+}
+
+.required-note-top {
+  font-size: 0.9rem;
+  color: #5c4033cc; /* subtle brand color */
+  margin-bottom: 1rem;
+  text-align: left; /* aligns nicely above the form */
+}
+
+
+/* Onboarding Form */
+.onboarding-form {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #ffffff; /* match about-page card background */
+  border-radius: 14px; /* match about-page card rounding */
+  max-width: 600px;
+  margin: -50px auto 60px auto;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08); /* match about-page card shadow */
+  transition: transform 0.3s, box-shadow 0.3s;
+  margin-top: 30px;
+}
+
+.onboarding-form:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+}
+
+.onboarding-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.onboarding-form input,
+.onboarding-form select,
+.onboarding-form textarea {
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+.onboarding-form input:focus,
+.onboarding-form select:focus,
+.onboarding-form textarea:focus {
+  border-color: #5c4033; /* match about-page accent */
+  box-shadow: 0 0 8px rgba(92,64,51,0.3);
+  outline: none;
+}
+
+.onboarding-form select {
+  appearance: none;
+  background-color: #fff;
+}
+
+.onboarding-form button {
+  padding: 14px;
+  border-radius: 8px;
+  background-color: #5c4033; /* match about-page accent */
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.onboarding-form button:hover {
+  background-color: #3e2b21;
+  transform: translateY(-2px);
+}
+
+.select-service {
+  -webkit-appearance: none; /* Remove default arrow in Chrome/Safari */
+  -moz-appearance: none;    /* Remove default arrow in Firefox */
+  appearance: none;         /* Remove default arrow in other browsers */
+  background-image: url("data:image/svg+xml,%3Csvg fill='none' stroke='%235c4033' stroke-width='2' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E"); /* down arrow icon */
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  background-size: 1rem;
+  padding-right: 2.5rem; /* space for icon */
+  border-radius: 12px;
+  border: 1px solid #d9d2c6;
+  font-size: 1rem;
+  padding: 0.9rem 1.2rem;
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.select-service:focus {
+  border-color: #c9a36a;
+  box-shadow: 0 0 0 3px rgba(201, 163, 106, 0.2);
+}
+
+form {
+  display: flex;
+  flex-direction: column; /* stack all fields vertically */
+  gap: 1.5rem;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.9rem 1.2rem;
+  border-radius: 12px;
+  border: 1px solid #d9d2c6;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #c9a36a;
+  box-shadow: 0 0 0 3px rgba(201, 163, 106, 0.2);
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+button {
+  padding: 1rem 2rem;
+  background-color: #c9a36a;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #b38f55;
+  transform: translateY(-2px);
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-hero {
+    height: 40vh;
+  }
+
+  .contact-hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .contact-hero-content p {
+    font-size: 1rem;
+  }
+
+  .onboarding-form {
+    margin: 20px auto 40px auto;
+    padding: 40px 15px;
+  }
+}

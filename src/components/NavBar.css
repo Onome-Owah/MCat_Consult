@@ -1,0 +1,107 @@
+/* ======================
+   NAVBAR
+   ====================== */
+.navbar {
+  background-color: #fefefe; /* Tan background */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  font-family: Arial, sans-serif;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+}
+
+/* Logo as text (or image can go inside .logo-link) */
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #f5f3f2; /* Dark brown */
+  text-decoration: none;
+}
+
+.logo-link img {
+  height: 50px; /* adjust as needed */
+  width: auto;
+}
+
+/* Nav links */
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #3e2b21; /* Medium Blue */
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #E6A23C; /* Orange accent */
+}
+
+/* Hamburger (mobile) */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+  z-index: 1001;
+}
+
+.line {
+  width: 25px;
+  height: 3px;
+  background-color: #3e2b21;   /* dark brown for contrast */
+  transition: all 0.3s ease;
+}
+
+.rotate1 {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.rotate2 {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+.fade {
+  opacity: 0;
+}
+
+/* ======================
+   MOBILE STYLES
+   ====================== */
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background-color: #d2b48c; /* Tan background */
+    flex-direction: column;
+    align-items: center;
+    display: none;
+    gap: 15px;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+}
